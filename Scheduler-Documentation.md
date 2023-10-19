@@ -1,0 +1,1 @@
+The Scheduler takes time in the following format: "HH:mm" 24 Hour time. It is running on UTC. Users will need to input a time and their timezone information. The backend will convert for them.
